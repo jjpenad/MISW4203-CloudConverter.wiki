@@ -1,0 +1,26 @@
+# Plan de Pruebas de Carga para aplicación de Conversión de Video
+## 1. Entorno de Prueba
+La aplicación se despliega en Docker utilizando docker-compose, que incluye servicios para Flask (la aplicación web), Redis (la base de datos en memoria) y Celery (la cola de tareas).
+## 2. Criterios de Aceptación
+Los criterios de aceptación para las pruebas de carga incluyen:
+* **Tiempo de respuesta:** El tiempo medio de respuesta debe ser inferior a 2 segundos para el 95% de las solicitudes.
+* **Rendimiento:** La aplicación debe ser capaz de manejar al menos 100 solicitudes concurrentes.
+* **Utilización de recursos:** La utilización de CPU y memoria debe mantenerse por debajo del 70% durante las pruebas.
+## 3. Escenarios de Prueba
+Los escenarios clave para las pruebas incluyen:
+* **Escenario 1:** Un usuario envía una solicitud para convertir un video. Este escenario prueba la funcionalidad principal de la aplicación y su capacidad para manejar múltiples solicitudes simultáneas.
+* **Escenario 2:** Un usuario se autentica con JWT. Este escenario prueba la capacidad del sistema para manejar la autenticación bajo carga.
+## 4. Parámetros de Configuración
+Los parámetros de configuración para JMeter se establecerán para simular el número esperado de usuarios concurrentes durante el funcionamiento normal y los picos de uso.
+## 5. Escenarios Clave
+Los dos escenarios clave para las próximas entregas son:
+* **Escenario Clave 1 (Capa Web):** Un usuario se autentica con JWT y luego envía una solicitud para convertir un video. Este escenario simula una ruta crítica del usuario a través de la capa web.
+* **Escenario Clave 2 (Capa de Procesamiento por Lotes):** Varios usuarios envían solicitudes para convertir videos al mismo tiempo. Este escenario simula una carga pesada en la capa de procesamiento por lotes.
+## 6. Herramienta e Infraestructura para las Pruebas de Carga
+Para llevar a cabo las pruebas de carga, utilizaremos Apache JMeter. JMeter es una herramienta de pruebas de carga de código abierto que puede simular múltiples usuarios concurrentes y recoger una variedad de métricas, lo que la hace ideal para nuestras necesidades.
+En cuanto a la infraestructura requerida para ejecutar las pruebas de carga, utilizaremos una instancia de cómputo en Amazon EC2 proporcionada por AWS Academy. Esta instancia actuará como cliente o usuario simulado durante las pruebas.
+Para dimensionar adecuadamente la instancia de EC2, debemos tener en cuenta tanto las necesidades de JMeter como las características específicas de nuestras pruebas. JMeter es una aplicación basada en Java, por lo que su uso de recursos puede ser considerable, especialmente cuando se simulan muchos usuarios concurrentes.
+Teniendo en cuenta esto, recomendaría al menos lo siguiente para la instancia de EC2:
+* **CPU:** Al menos 2 vCPUs. JMeter puede ser bastante intensivo en CPU, especialmente con un gran número de usuarios concurrentes.
+* **Memoria:** Al menos 4 GB de RAM. JMeter puede consumir bastante memoria, especialmente si se recogen muchas métricas o si las respuestas del servidor son grandes.
+* **Disco:** Al menos 20 GB de espacio en disco. Esto debería ser suficiente para el sistema operativo, JMeter, cualquier script o dato necesario para las pruebas y los resultados de las pruebas.
