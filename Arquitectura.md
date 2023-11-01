@@ -9,3 +9,7 @@
 
 # Vista de concurrencia
 ![Concurrencia](https://github.com/jjpenad/MISW4203-CloudConverter/assets/97612376/990e98e7-3e1a-4060-be12-38c1fb698bb9)
+
+# Vista de despliegue Cloud
+![Despliegue cloud](https://github.com/jjpenad/MISW4203-CloudConverter/assets/97612376/60a57cf5-85d9-4f45-b030-2040231ebbd1)
+
