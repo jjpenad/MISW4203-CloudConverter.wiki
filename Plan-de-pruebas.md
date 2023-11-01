@@ -24,3 +24,30 @@ Teniendo en cuenta esto, recomendaría al menos lo siguiente para la instancia d
 * **CPU:** Al menos 2 vCPUs. JMeter puede ser bastante intensivo en CPU, especialmente con un gran número de usuarios concurrentes.
 * **Memoria:** Al menos 4 GB de RAM. JMeter puede consumir bastante memoria, especialmente si se recogen muchas métricas o si las respuestas del servidor son grandes.
 * **Disco:** Al menos 20 GB de espacio en disco. Esto debería ser suficiente para el sistema operativo, JMeter, cualquier script o dato necesario para las pruebas y los resultados de las pruebas.
+## 7. Resultados obtenidos en las Pruebas de Carga
+Para la ejecución del plan de pruebas con JMeter, se llevó a cabo una simulación de 100 usuarios concurrentes con un periodo de subida de 50 segundos, en la creación de una tarea de conversión de video. Obteniendo los siguientes resultados.
+
+* **Reporte resumen** 
+<img width="1233" alt="Reporte resumen" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/d0307bb7-2a2c-4dec-94b7-97bf2769653f">
+<br/>
+
+* **Resultados en vista de árbol** 
+
+<img width="1233" alt="Tabla1" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/9abc9589-08ac-49db-a75e-48573d39c322">
+<img width="1233" alt="Tabla2" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/6aa5a212-f9c7-4aa1-80f0-48a3641e232e">
+<img width="1233" alt="Tabla3" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/1ac919f5-d853-4df7-be17-941be3a5bcd8">
+
+<br/>
+
+* **Gráfico de resultados** 
+<img width="1233" alt="Gráfico de Resultados" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/d449359f-956d-47f7-8aa7-eb267ed3e67a">
+
+<br/>
+
+* **Conclusiones** 
+
+De lo anterior podemos concluir que el microservicio fue capaz de soportar los request de 100 usuarios concurrentes en 50 segundos. Es decir, un request cada 2 segundos y completar las 100 tareas exitosamente, y logramos obtener las métricas que esperabamos
+
+
+
+
