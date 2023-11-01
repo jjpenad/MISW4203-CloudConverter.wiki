@@ -43,6 +43,7 @@ Para la ejecución del plan de pruebas con JMeter, se llevó a cabo una simulaci
 <img width="1233" alt="Gráfico de Resultados" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/d449359f-956d-47f7-8aa7-eb267ed3e67a">
 
 <br/>
+<br/>
 
 * **Conclusiones** 
 
