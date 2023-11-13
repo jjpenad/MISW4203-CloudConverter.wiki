@@ -50,5 +50,21 @@ Para la ejecución del plan de pruebas con JMeter, se llevó a cabo una simulaci
 De lo anterior podemos concluir que el microservicio fue capaz de soportar los request de 100 usuarios concurrentes en 50 segundos. Es decir, un request cada 2 segundos y completar las 100 tareas exitosamente, y logramos obtener las métricas que esperabamos
 
 
+## 8. Resultados obtenidos en las Pruebas de Carga (Con autoscaling)
 
+Para la ejecución del plan de pruebas con JMeter, se llevó a cabo una simulación de 1000 usuarios concurrentes con un periodo de subida de 10 segundos y 2 repeticiones en la creación de una tarea de conversión de video. Obteniendo los siguientes resultados.
+
+* **Reporte resumen** 
+<img width="1232" alt="Reporte resumen" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/cc3bf2d6-ac0c-46d7-a41f-245fe8d45154">
+
+<br/>
+
+* **Resultados en vista de árbol** 
+<img width="1232" alt="Ver Resultados en Árbol" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/d9311172-9519-412e-8d2e-2d2270500ea5">
+
+<br/>
+
+* **Gráfico de resultados** 
+
+<img width="1232" alt="Ver Resultados en Árbol" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/f067b1ff-f4bc-40ad-a82d-fe3be4f0a84c">
 
