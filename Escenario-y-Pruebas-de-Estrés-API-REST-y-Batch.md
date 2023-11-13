@@ -66,5 +66,6 @@ Para la ejecución del plan de pruebas con JMeter, se llevó a cabo una simulaci
 
 * **Gráfico de resultados** 
 
-<img width="1232" alt="Ver Resultados en Árbol" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/f067b1ff-f4bc-40ad-a82d-fe3be4f0a84c">
+<img width="1232" alt="Gráfico de Resultados" src="https://github.com/jjpenad/MISW4203-CloudConverter/assets/124089996/a143bdea-de17-49c1-9225-2a1c1ebac239">
+
 
