@@ -1,4 +1,4 @@
-# Plan de Pruebas de Carga para aplicación de Conversión de Video
+# Escenario y Pruebas de Estrés API REST y Batch para aplicación de Conversión de Video
 ## 1. Entorno de Prueba
 La aplicación se despliega en Docker utilizando docker-compose, que incluye servicios para Flask (la aplicación web), Redis (la base de datos en memoria) y Celery (la cola de tareas).
 ## 2. Criterios de Aceptación
