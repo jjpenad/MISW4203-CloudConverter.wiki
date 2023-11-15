@@ -1,5 +1,7 @@
 # Integrantes del equipo
 
+## Equipo #7
+
 | Nombre                             | Correo                            |
 |-----------------------------------|-----------------------------------|
 | Nicolás Rey                       | n.reyd@uniandes.edu.co            |
